@@ -1,0 +1,11 @@
+{
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.1+cu130",
+  "cpu": "x86_64",
+  "cpu_cores_logical": 2,
+  "cpu_cores_physical": 1,
+  "ram_gb": 12.7,
+  "gpu": "Tesla T4",
+  "vram_gb": 14.6
+}

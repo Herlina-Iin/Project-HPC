@@ -1,0 +1,20 @@
+# dataset (dari Kaggle)
+TB_Chest_Radiography_Database/
+data/
+*.zip
+
+# bobot model besar (simpan di Drive / Git LFS)
+*.pt
+*.pth
+*.ckpt
+
+# cache dan env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# kunci akses
+kaggle.json
+.env
